@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Budget Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>💰 Budget Dashboard</h1>
+
+  <input type="text" id="desc" placeholder="Description">
+  <input type="number" id="amount" placeholder="Amount (+income / -expense)">
+
+  <select id="category">
+    <option>Food</option>
+    <option>Travel</option>
+    <option>Study</option>
+    <option>Other</option>
+  </select>
+
+  <button onclick="addTransaction()">Add</button>
+
+  <h2>Balance: ₹ <span id="balance">0</span></h2>
+
+  <h3>Transactions</h3>
+  <ul id="list"></ul>
+
+  <h3>Category Summary</h3>
+  <ul id="summary"></ul>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
